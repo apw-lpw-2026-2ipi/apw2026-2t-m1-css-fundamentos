@@ -1,0 +1,29 @@
+/* Ex10 — Mini-Site Completo
+   Use tudo que aprendeu no M1!
+*/
+
+/* Reset e variáveis */
+*, *::before, *::after {
+    /* box-sizing: border-box; */
+}
+
+:root {
+    /* --cor-primaria: #2563eb; */
+    /* --cor-texto: #1f2937; */
+    /* --espaco: 1rem; */
+}
+
+/* Header */
+/* header { ... } */
+/* nav a { ... } */
+/* nav a:hover { ... } */
+
+/* Main */
+/* main { ... } */
+/* section { ... } */
+
+/* Footer */
+/* footer { ... } */
+
+/* @media — responsivo */
+/* @media (min-width: 768px) { ... } */

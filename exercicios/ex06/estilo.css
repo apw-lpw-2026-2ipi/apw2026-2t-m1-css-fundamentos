@@ -1,0 +1,24 @@
+/* Ex06 — Unidades CSS (rem, em, %, vw/vh, clamp)
+   Mobile-first: comece pelo mobile, use min-width para telas maiores.
+*/
+
+/* Tamanho base (16px por padrão) */
+/* html { font-size: 16px; } */
+
+/* rem — relativo ao root */
+/* .texto-grande { font-size: 2rem; } */
+
+/* em — relativo ao pai */
+/* .texto-medio { font-size: 1.2em; } */
+
+/* % — relativo ao container */
+/* .container { width: 90%; max-width: 1200px; } */
+
+/* vw/vh — relativo à viewport */
+/* .hero { height: 50vh; width: 100vw; } */
+
+/* clamp(min, ideal, max) — tamanho fluido */
+/* .caixa-responsiva { font-size: clamp(1rem, 2.5vw, 2rem); } */
+
+/* @media — mobile-first */
+/* @media (min-width: 768px) { ... } */

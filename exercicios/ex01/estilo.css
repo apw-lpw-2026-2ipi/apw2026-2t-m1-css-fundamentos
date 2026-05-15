@@ -1,0 +1,15 @@
+/* Ex01 — Seletores CSS
+   TODO: Adicione estilos usando seletores de tag, classe e id
+   Referência: CAPITULO-M1-CSS-FUNDAMENTOS.md — Seção 1
+*/
+
+/* SELETOR DE TAG — estiliza todos os elementos daquele tipo */
+/* Exemplo: p { color: #333; } */
+
+
+/* SELETOR DE CLASSE — usa ponto antes do nome (.nome) */
+/* Exemplo: .subtitulo { font-size: 1.5rem; } */
+
+
+/* SELETOR DE ID — usa # antes do nome (#nome) */
+/* Exemplo: #titulo-principal { color: #2563eb; } */

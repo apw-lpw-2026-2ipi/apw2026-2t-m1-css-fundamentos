@@ -1,0 +1,19 @@
+/* Ex04 — Pseudo-classes e Pseudo-elementos
+   TODO: Adicione efeitos de hover, focus e pseudo-elementos.
+*/
+
+/* :hover — efeito ao passar o mouse */
+/* .btn-primario:hover { ... } */
+
+/* :focus — destaque ao focar (acessibilidade) */
+/* input:focus { ... } */
+
+/* ::before ou ::after — conteúdo gerado */
+/* .btn-primario::before { content: "→ "; } */
+
+/* transition — suaviza as mudanças */
+/* .btn-primario { transition: ...; cursor: pointer; } */
+
+/* :nth-child ou :first-child */
+/* .lista-servicos li:first-child { ... } */
+/* .lista-servicos li:nth-child(2) { ... } */

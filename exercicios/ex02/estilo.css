@@ -1,0 +1,31 @@
+/* Ex02 — Box Model
+   TODO: Implemente o box model conforme o README.md
+*/
+
+/* Reset universal — aplica box-sizing a todos os elementos */
+/* * { box-sizing: ...; margin: ...; padding: ...; } */
+
+
+/* Container principal */
+/* .container { ... } */
+
+
+/* Cartão de produto */
+/* .card {
+    border: ...;
+    margin: ...;
+    padding: ...;
+    width: ...;
+} */
+
+
+/* Imagem do produto */
+/* .card-imagem { ... } */
+
+
+/* Corpo do cartão */
+/* .card-corpo { padding: ...; } */
+
+
+/* Preço em destaque */
+/* .preco { ... } */

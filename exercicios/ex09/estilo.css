@@ -1,0 +1,23 @@
+/* Ex09 — Multi-column e Float */
+
+/* columns (multi-column layout) */
+/* .revista {
+    column-count: 2;
+    column-gap: 2rem;
+    column-rule: 1px solid #ddd;
+} */
+
+/* float — para layout lateral */
+/* .sidebar { float: right; width: 30%; }
+   .revista { float: left; width: 65%; } */
+
+/* clear — limpa o float */
+/* main::after { content: ""; display: block; clear: both; } */
+
+/* text-overflow — corta texto longo */
+/* .titulo-overflow {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+} */

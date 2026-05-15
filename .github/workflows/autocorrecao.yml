@@ -1,0 +1,38 @@
+name: "🎨 Autocorreção — M1: CSS Fundamentos"
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  autocorrecao:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Checkout do repositório"
+        uses: actions/checkout@v4
+
+      - name: "Configurar Python 3.11"
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: "Instalar dependências"
+        run: pip install beautifulsoup4 cssutils
+
+      - name: "Listar arquivos entregues"
+        run: |
+          echo "=== Estrutura do repositório ==="
+          ls -la
+          echo "=== Exercícios ==="
+          ls exercicios/ 2>/dev/null || echo "(pasta exercicios não encontrada)"
+
+      - name: "🔍 Autocorreção"
+        run: python tests/test_m1.py
+
+      - name: "📊 Resumo"
+        if: always()
+        run: |
+          echo "## 🎨 M1 — CSS Fundamentos" >> $GITHUB_STEP_SUMMARY
+          echo "Autocorreção executada. Veja os detalhes acima." >> $GITHUB_STEP_SUMMARY

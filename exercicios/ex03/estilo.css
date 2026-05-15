@@ -1,0 +1,23 @@
+/* Ex03 — Cores e Tipografia
+   TODO: Defina variáveis CSS no :root, importe uma fonte do Google Fonts
+   e aplique tipografia ao conteúdo.
+   Referência: CAPITULO-M1 — Seção 3
+*/
+
+/* 1. Importe uma fonte do Google Fonts aqui:
+   @import url('https://fonts.googleapis.com/css2?family=...&display=swap'); */
+
+
+/* 2. Defina variáveis no :root */
+:root {
+    /* --cor-primaria: ...; */
+    /* --cor-texto: ...; */
+    /* --fonte-principal: ...; */
+}
+
+/* 3. Aplique as variáveis */
+/* body { font-family: var(--fonte-principal); color: var(--cor-texto); } */
+
+/* 4. Estilize os títulos */
+/* h1 { ... } */
+/* h2 { line-height: ...; text-align: ...; } */

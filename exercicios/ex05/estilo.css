@@ -1,0 +1,16 @@
+/* Ex05 — Display e Posicionamento */
+
+/* display: block, inline, inline-block */
+/* .caixa-relativa { display: block; } */
+
+/* position: relative — âncora para filhos absolutos */
+/* .caixa-relativa { position: relative; } */
+
+/* position: absolute — posiciona em relação ao pai relativo */
+/* .badge { position: absolute; top: ...; right: ...; z-index: ...; } */
+
+/* overflow: hidden — corta conteúdo que sai do container */
+/* .caixa-relativa { overflow: hidden; } */
+
+/* position: fixed — fica fixo na tela ao rolar */
+/* .rodape-fixo { position: fixed; bottom: 0; } */
